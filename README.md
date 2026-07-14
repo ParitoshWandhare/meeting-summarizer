@@ -125,7 +125,7 @@ meeting-summarizer/
 ### 1. Clone and install dependencies
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ParitoshWandhare/meeting-summarizer.git
 cd meeting-summarizer
 
 cd backend && npm install
